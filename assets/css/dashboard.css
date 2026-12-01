@@ -1,0 +1,82 @@
+body {
+    background-color: rgb(115, 148, 177);
+}
+
+#collect_all_dashboard {
+    background-color: rgb(158, 137, 110);
+    margin-top: 6.5em;
+    margin-bottom: 3em;
+    height: 90%;
+    display: flow-root;
+}
+
+.searchers {
+    width: 99%;
+    height: 2em;
+    font-size: larger;
+    font-weight: bold;
+    position: fixed;
+    z-index: 2;
+}
+
+#search {
+    width: 50%;
+    height: 2em;
+}
+
+#all_button {
+    float: right;
+    width: 5em;
+    height: 2em;
+    background-color: rgb(92, 128, 182);
+}
+
+#food_button {
+     float: right;
+     height: 2em;
+     width: 5em;
+     background-color: rgb(73, 145, 109);
+}
+
+#drink_button {
+    float: right;
+    height: 2em;
+    width: 5em;
+    background-color: rgb(72, 104, 59);
+}
+
+#one_item_box {
+    margin-top: 1.8em;
+    font-style: italic;
+    background-color: rgb(197, 173, 141);
+}
+
+.box_pack {
+    margin-left: .2em;
+    display: flex;
+}
+
+.left_box {
+    width: 25%;
+    text-align: center;
+}
+
+.center_box {
+    width: 50%;
+    text-align: center;
+}
+
+.description {
+    height: 8em;
+}
+
+.right_box {
+    width: 25%;
+    text-align: center;
+}
+
+.detail_information {
+    text-align: center;
+}
+
+

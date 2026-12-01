@@ -7,8 +7,9 @@ footer {
     align-items: center;
     border-top-left-radius: 9px;
     border-top-right-radius: 9px;
-    position: absolute;
+    position: fixed;
     bottom: 0;
+    z-index: 3;
 }
 
 #privacy {
@@ -23,4 +24,10 @@ footer {
 #security {
     float: right;
     margin-right: 1em;
+}
+
+
+.footer_anchor {
+    text-decoration: none;
+    color: #000;
 }

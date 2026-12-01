@@ -10,8 +10,9 @@
     background-color: rgb(114, 143, 48);
     text-align: center;
     border-radius: 9px;
-    position: absolute;
+    position: fixed;
     top: 0.1em;
+    z-index: 3;
 }
 
 #top_header {
@@ -30,3 +31,13 @@
     border-radius: 9px;
 }
 
+#back_button {
+    float: right;
+    padding-right: 1em;
+}
+
+
+.header_anchor {
+    text-decoration: none;
+    color: #000;
+}

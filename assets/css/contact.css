@@ -1,0 +1,28 @@
+body {
+    background-color: rgb(102, 125, 145);
+}
+
+.contact_information {
+    margin-top: 6.7em;
+    margin-left: 3em;
+}
+
+#command {
+    text-align: center;
+    font-weight: bold;
+}
+
+#contact_address {
+    padding-top: 20em;
+    font-style: italic;
+}
+
+.contact_anchor {
+    text-decoration: underline;
+}
+
+#send {
+    background-color: rgb(29, 101, 247);
+    margin-left: 25%;
+    font-weight: bold;
+}
