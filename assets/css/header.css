@@ -1,0 +1,18 @@
+body {
+    background-color: rgb(66, 89, 109);
+}
+
+#collect_all {
+    width: 99%;
+    margin: 0 auto;
+    height: 6em;
+    background-color: rgb(114, 143, 48);
+    text-align: center;
+}
+
+#top_header {
+    width: 90%;
+    height: 3em;
+    background-color: rgb(150, 129, 153);
+}
+
