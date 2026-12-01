@@ -7,6 +7,9 @@ include("includes/header.php");
     <head>
         <meta charset="UTF-8">
         <title>Wellcome_Ethio_Foods</title>
+        <link rel="stylesheet" href="assets/css/header.css" type="text/css">
+        <link rel="stylesheet" href="assets/css/index.css" type="text/css">
+        <link rel="stylesheet" href="assets/css/footer.css" type="text/css">
     </head>
     <body>
         <div id="collect_all_index">

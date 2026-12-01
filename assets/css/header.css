@@ -1,18 +1,32 @@
-body {
-    background-color: rgb(66, 89, 109);
+#logo {
+    float: left;
 }
 
 #collect_all {
     width: 99%;
     margin: 0 auto;
-    height: 6em;
+    margin-top: -0.8em;
+    height: 5.6em;
     background-color: rgb(114, 143, 48);
     text-align: center;
+    border-radius: 9px;
+    position: absolute;
+    top: 0.1em;
 }
 
 #top_header {
-    width: 90%;
     height: 3em;
-    background-color: rgb(150, 129, 153);
+    margin: auto;
+    background-color: rgb(119, 70, 126);
+    font-weight: bolder;
+    border-radius: 9px;
+}
+
+#below_header {
+    height: 2.5em;
+    margin: auto;
+    margin-top: -1em;
+    background-color: rgb(91, 113, 153);
+    border-radius: 9px;
 }
 

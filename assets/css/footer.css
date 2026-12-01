@@ -1,0 +1,26 @@
+footer {
+    width: 99%;
+    margin: 0 auto;
+    height: 3em;
+    background-color: rgb(125, 103, 146);
+    text-align: center;
+    align-items: center;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    position: absolute;
+    bottom: 0;
+}
+
+#privacy {
+    float: left;
+    margin-left: 1em;
+}
+
+#contact {
+    float: center;
+}
+
+#security {
+    float: right;
+    margin-right: 1em;
+}
