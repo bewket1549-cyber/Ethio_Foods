@@ -1,0 +1,23 @@
+body {
+    background-color: rgb(82, 110, 143);
+}
+
+.full_page {
+    text-align: center;
+}
+
+.header {
+    width: 99%;
+    font-weight: bolder;
+    font-size: x-large;
+    background-color: rgb(143, 101, 38);
+}
+
+.form {
+    margin-top: 20%;
+    font-weight: bold;
+}
+
+#login {
+    background-color: hsl(216, 98%, 59%);
+}

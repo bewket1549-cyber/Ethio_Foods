@@ -1,0 +1,72 @@
+body {
+    background-color: rgb(122, 136, 141);
+}
+
+.upload_header {
+    width: 99%;
+    height: 2em;
+    padding-bottom: 1em;
+    font-weight: bolder;
+    font-size: x-large;
+    text-align: center;
+    background-color: rgb(122, 97, 66);
+    position: fixed;
+    top: 0.5em;
+}
+
+#logout {
+    float: right;
+    background-color: rgb(172, 19, 19);
+    color: aliceblue;
+    margin-top: -1.9em;
+}
+
+.search_line {
+    width: 99%;
+    height: 2em;
+    font-size: x-large;
+    position: fixed;
+    top: 5em;
+}
+
+#search_box_on_admin {
+    width: 40%;
+    height: 2em;
+    margin-left: 4.5em;
+}
+
+#add_new {
+    float: right;
+    margin-right: 11em;
+    background-color: green;
+    height: 2em;
+    font-weight: bold;
+}
+
+.fields {
+    margin-top: 11em;
+    margin-left: 2em
+}
+
+.input_field {
+    width: 40%;
+    float: right;
+    margin-right: 35em;
+}
+
+#detail_info_upload {
+    text-align: center;
+}
+
+#save {
+    background-color: orange;
+    float: left;
+    margin-left: 10em;
+}
+
+#delete {
+    background-color: rgb(168, 30, 30);
+    float: right;
+    margin-right: 10em;
+}
+
