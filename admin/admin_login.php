@@ -14,7 +14,7 @@
             <form action="">
                 <p><label for="">User Name: <input type="text"></label></p>
                 <p><label for="">Password: <input type="text"></label></p>
-                <p><button id="login">Login</button></p>
+                <p><button id="login">Login</button> <span><a href="admin_signup.php">Don't have an account? Sign up.</a></span></p>
             </form>
            </div>
         </div>
