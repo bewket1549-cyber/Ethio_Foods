@@ -10,6 +10,8 @@ if($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["signup"]))
       $new_password=$_POST["new_password"];
       $confirm_password= $_POST["confirm_password"];
 
+      
+
     }
 
 else {
