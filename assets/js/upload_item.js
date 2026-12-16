@@ -1,17 +1,29 @@
-var search_box_on_admin=document.getElementById("search_box_on_admin");
 var add_new=document.getElementById("add_new");
-var inside_datalist=document.getElementById("inside_datalist");
-var save=document.getElementById("save");
-var remove=document.getElementById("delete");
-var search_list;
+var ID=document.getElementById("id");
+var item_name=document.getElementById("name");
+var optional_name=document.getElementById("optional_name");
+var eat_way=document.getElementById("eat_way");
+var upload_image=document.getElementById("upload_image");
+var price=document.getElementById("price");
+var description=document.getElementById("description");
+var video_link=document.getElementById("video_link");
 
 function start() {
-    inside_datalist.addEventListener("click",function(){
-        if(search_list.length != 0 ){
-           
-        }
-    },false);
+
+    add_new.addEventListener("click",clearInputFields,false);
+
 }
 
+function clearInputFields() {
+    
+    ID.value = "";
+    item_name.value="";
+    optional_name.value="";
+    eat_way.value="";
+    upload_image.value="";
+    price.value="";
+    description.value="";
+    video_link.value="";
+}
 
 window.addEventListener("load",start,false);

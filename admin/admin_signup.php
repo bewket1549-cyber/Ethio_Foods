@@ -26,4 +26,4 @@
         
     </body>
 </html>
-<script src="../assets/js/admin_signup.js"></script>
+<script src="../assets/js/admin_signup.js" type="text/javascript"></script>

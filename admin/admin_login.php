@@ -11,7 +11,7 @@
             <p>Ethiopian Food and Drink Menus Admin login</p>
            </div>
            <div class="form">
-            <form action="configration.php" method="POST">
+            <form action="../database/configration.php" method="POST">
                 <p><label for="">E-mail: </label><input type="email" id="email" name="email" required></p>
                 <p><label for="">Password: </label><input type="password" id="password" name="password" minlength="6" maxlength="8" required></p>
                 <p><span id="login_message"></span></p>
