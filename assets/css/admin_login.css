@@ -14,8 +14,15 @@ body {
 }
 
 .form {
+    display:flex;
     margin-top: 20%;
     font-weight: bold;
+}
+
+label {
+    display: inline-block;
+    width: 120px;
+    text-align: left;
 }
 
 #login {
