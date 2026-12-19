@@ -41,6 +41,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST") {
         if(move_uploaded_file($temp_name,$target_location)){
             $insert_item_sql=$conn->prepare("insert into $dbname.$Food_Drink
             (Name,Optional_Name,Eat_Drink,Yethom_Yefsk,Eat_Drink_Way,Image_path,Price,Description,video_Link) values(?,?,?,?,?,?,?,?,?)");
+            
             $insert_item_sql->bind_param("sssssssss",$name,$optional_name,$eat_drink,$yetsom_yefsk,$eat_drink_way,$target_location,$price,$description,$video_link);
 
             if(!$insert_item_sql->execute())

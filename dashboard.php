@@ -1,8 +1,3 @@
-<?php
-include("includes/header.php");
-?>
-
-
 <!DOCTYPE html>
 <html>
     <head>
@@ -13,21 +8,24 @@ include("includes/header.php");
         <link rel="stylesheet" href="assets/css/footer.css" type="text/css">
     </head>
     <body>
+<?php
+include("includes/header.php");
+?>         
+    <main>
         <div id="collect_all_dashboard">
             <div class="searchers">
-                <label for="">Search Food፡ <input id="search" placeholder="search foods & drinks" list="list_of_foods_drinks"> <button id="drink_button">Drink</button><button id="food_button">Food</button><button id="all_button">All</button></label>
-                <datalist id="list_of_foods_drinks">
-                    <option value="list of foods & drinks"></option>
-                </datalist>
+                <label for="">Search Food፡ <input id="search" placeholder="search foods & drinks" list="list_of_foods_drinks"> <button name="drink" id="drink_button">Drink</button><button name="food" id="food_button">Food</button><button name="all" id="all_button">All</button></label>
+                <datalist id="list_of_foods_drinks"></datalist>
             </div>
-            <div id="one_item_box">
-            <div class="box_pack">
-                <div class="left_box">
+            <div id="all_items_box">
+            <div class="box_pack" id="box_pack">
+                <!--<div class="left_box">
                     <p class="left_box_item">Name</p>
-                    <p class="left_box_item">"Name of food"</p>
-                    <p class="left_box_item">"Eat/Drink"</p><hr>
+                    <p class="left_box_item">"Name of food"</p><hr>
                     <p class="left_box_item">Optional Name</p>
                     <p class="left_box_item">"Optional Name"</p><hr>
+                    <p class="left_box_item">Eat/Drink</p>
+                    <p class="left_box_item">"Eat/Drink"</p><hr>
                     <p class="left_box_item">Yetsom/yefsk</p>
                     <p class="left_box_item">"tsom/fsk"</p><hr>
                     <p class="left_box_item">Abelal/Atetat</p>
@@ -45,13 +43,16 @@ include("includes/header.php");
                     </div><hr>
                     <p class="right_box_item">Abelat/Atetat Video link</p>
                     <p class="right_box_item">"video url"</p>
-                </div>
+                </div> -->
             </div>
-            <p class="detail_information">Detail information about the <span>"name of food/drink"</span></p>
             </div>
         </div>
-    </body>
-</html>
+    </main>
 <?php
 include("includes/footer.php");
 ?>
+
+<script src="assets/js/dashboard.js" type="text/javascript"></script>
+    </body>
+</html>
+
