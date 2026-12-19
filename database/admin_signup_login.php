@@ -2,6 +2,16 @@
 
 include("db_connection.php");
 
+$create_admin_register_table ="create table if not exists $dbname.$admin_register 
+(First_Name varchar(15),Last_Name varchar(15),Email varchar(30) primary key,Phone varchar(15) unique,New_Password varchar(8),Confirm_Password varchar(8));";
+
+if($conn->query($create_admin_register_table)) {
+}
+
+else {
+    echo "Error occuriing while creating admin register table" .$conn->error;
+}
+
 if($_SERVER["REQUEST_METHOD"] == "POST") 
     {
     

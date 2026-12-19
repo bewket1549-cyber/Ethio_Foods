@@ -12,7 +12,7 @@
             <p>Ethiopian Food and Drink Menus Admin login</p>
            </div>
            <div class="form">
-            <form id="adminSignupForm" action="../database/configration.php" method="POST">
+            <form id="adminSignupForm" action="../database/admin_signup_login.php" method="POST">
                 <p><label for="">First Name: </label><input name="first_name" type="text" id="first_name" placeholder="Enter your first name" required autofocus></p>
                 <p><label for="">Last Name: </label><input name="last_name" type="text" id="last_name" placeholder="Enter your last name" required></p>
                 <p><label for="">Email: </label><input name="email" type="email" id="email" placeholder="example@domain.com" required></p>

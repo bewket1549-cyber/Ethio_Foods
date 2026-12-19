@@ -5,6 +5,7 @@ $username="root";
 $password="";
 $dbname="ethio_foods";
 $admin_register="registered_admin";
+$Food_Drink="Food_Drink";
 
 $conn = new mysqli($servername,$username,$password);
 
@@ -22,16 +23,6 @@ else {
     else {
         echo "Error occurring while creating database: " .$conn->error ; 
     }
-}
-
-$create_admin_register_table ="create table if not exists $dbname.$admin_register 
-(First_Name varchar(15),Last_Name varchar(15),Email varchar(30) primary key,Phone varchar(15) unique,New_Password varchar(8),Confirm_Password varchar(8));";
-
-if($conn->query($create_admin_register_table)) {
-}
-
-else {
-    echo "Error occuriing while creating admin register table" .$conn->error;
 }
 
 ?>
